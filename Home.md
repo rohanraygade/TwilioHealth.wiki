@@ -1,7 +1,7 @@
 # Twilio Health Project
 
 ## **Pictures**
-![Team 2](https://github.com/gadeShivani/FinAssist/blob/temporaryBranch/Pictures/FinAssist.jpg)
+![Team 2](https://github.com/rohanraygade/TwilioHealth/blob/master/Team.png)
 
 ## **Team**
 * Ankit Mohokar: am97811n@pace.edu, Developer, and Tester
