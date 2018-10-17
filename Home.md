@@ -10,3 +10,6 @@
 
 ## **Presentation**
 <a href="https://drive.google.com/open?id=1CRSI_2KIGA0yZtGw9UFnMbygCiGRHEwY">PowerPoint Presentation</a> <br>
+
+## **Poster**
+<a href="https://drive.google.com/open?id=1DivMonqoGBpUUJUilnTTQS5ERBZlDz1g">Poster</a> <br>
