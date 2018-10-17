@@ -7,3 +7,6 @@
 * Ankit Mohokar: am97811n@pace.edu, Developer, and Tester
 * Chinmay Deshpande: cd29588n@pace.edu, Developer, and Tester
 * Rohan Raygade: rr21209n@pace.edu, Developer, and Tester
+
+## **Presentation**
+<a href="https://drive.google.com/open?id=1CRSI_2KIGA0yZtGw9UFnMbygCiGRHEwY">PowerPoint Presentation Semester I</a> <br>
