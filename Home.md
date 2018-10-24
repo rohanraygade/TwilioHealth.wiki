@@ -9,7 +9,7 @@
 * Rohan Raygade: rr21209n@pace.edu, Developer, and Tester
 
 ## **Presentation**
-<a href="https://drive.google.com/open?id=1GghOX-IJWvz0Ms-_Z4kd0ohBWFdRZ2_M">PowerPoint Presentation</a> <br>
+<a href="https://drive.google.com/open?id=170hAZun9y7jiR4sEHiPjWSeeDNMxU6L4">PowerPoint Presentation</a> <br>
 
 ## **Poster**
 <a href="https://drive.google.com/open?id=1DivMonqoGBpUUJUilnTTQS5ERBZlDz1g">Poster</a> <br>
